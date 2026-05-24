@@ -5,7 +5,7 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <title>Dashboard - Sistema Cloud</title>
+    <title>Dashboard - Sistema Cloud hola</title>
     <link rel="stylesheet" href="../public/Styles.css">
 </head>
 <body>
